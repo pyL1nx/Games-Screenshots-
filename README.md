@@ -1,9 +1,9 @@
 <div align="center">
 
-# Aesthetic Game Wallpapers
-Curated, HUD-less virtual photography and desktop wallpapers captured in-game.
+# Aesthetic Game Screenshots
+Curated, HUD-less virtual photography , captured in-game.
 
-![Wallpapers](https://img.shields.io/badge/Wallpapers-136-8b5cf6?style=for-the-badge) ![Games](https://img.shields.io/badge/Games-16-0ea5e9?style=for-the-badge) ![Resolution](https://img.shields.io/badge/Resolution-1080p-10b981?style=for-the-badge)
+![Images](https://img.shields.io/badge/Wallpapers-136-8b5cf6?style=for-the-badge) ![Games](https://img.shields.io/badge/Games-16-0ea5e9?style=for-the-badge) ![Resolution](https://img.shields.io/badge/Resolution-1080p-10b981?style=for-the-badge)
 
 </div>
 
