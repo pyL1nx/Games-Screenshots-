@@ -1,7 +1,6 @@
 import os
 import urllib.parse
 
-# Change this to "." if your game folders are in the root instead of inside "images/"
 BASE_DIR = "Images"
 EXTENSIONS = (".png", ".jpg", ".jpeg", ".webp")
 COLS = 3
@@ -16,10 +15,41 @@ game_folders = sorted([
     if os.path.isdir(os.path.join(BASE_DIR, d)) and d not in ignore_dirs
 ])
 
+def clean_title(name: str) -> str:
+    # Fix "Assassin'S" and spacing around colons
+    title = name.replace("-", " ").replace("_", " ")
+    words = []
+    for w in title.split():
+        if w.lower() in {"of", "the", "and"} and words:
+            words.append(w.lower())
+        else:
+            words.append(w[0].upper() + w[1:] if len(w) > 1 else w.upper())
+    return " ".join(words).replace(" : ", ": ").replace("'S", "'s")
+
+# Pre-count total images
+total_images = 0
+gallery_data = []
+for folder in game_folders:
+    folder_path = os.path.join(BASE_DIR, folder)
+    images = sorted([
+        f for f in os.listdir(folder_path)
+        if f.lower().endswith(EXTENSIONS)
+    ])
+    if images:
+        total_images += len(images)
+        gallery_data.append((folder, clean_title(folder), images))
+
 lines = [
-    "# Aesthetic Game Wallpapers",
+    '<div align="center">',
     "",
+    "# Aesthetic Game Wallpapers",
     "Curated, HUD-less virtual photography and desktop wallpapers captured in-game.",
+    "",
+    f'![Wallpapers](https://img.shields.io/badge/Wallpapers-{total_images}-8b5cf6?style=for-the-badge) '
+    f'![Games](https://img.shields.io/badge/Games-{len(gallery_data)}-0ea5e9?style=for-the-badge) '
+    '![Resolution](https://img.shields.io/badge/Resolution-1080p%20%2F%204K-10b981?style=for-the-badge)',
+    "",
+    "</div>",
     "",
     "## Quick Clone",
     "```bash",
@@ -27,44 +57,37 @@ lines = [
     "```",
     "",
     "## Jump to Game",
+    "",
 ]
 
-for folder in game_folders:
-    title = folder.replace("-", " ").replace("_", " ").title()
-    anchor = title.lower().replace(" ", "-").replace(":", "")
-    lines.append(f"- [{title}](#{anchor})")
+# Clean inline navigation pills
+nav_links = []
+for folder, title, images in gallery_data:
+    anchor = title.lower().replace(" ", "-").replace(":", "").replace("'", "")
+    nav_links.append(f"[{title} ({len(images)})](#{anchor})")
 
+lines.append(" • ".join(nav_links))
+lines.append("")
+lines.append("---")
 lines.append("")
 
-for folder in game_folders:
-    folder_path = os.path.join(BASE_DIR, folder)
-    images = sorted([
-        f for f in os.listdir(folder_path)
-        if f.lower().endswith(EXTENSIONS)
-    ])
-    if not images:
-        continue
-
-    title = folder.replace("-", " ").replace("_", " ").title()
+# Borderless centered gallery per game
+for folder, title, images in gallery_data:
     lines.append(f"## {title}")
     lines.append("")
-    lines.append("| " + " | ".join([""] * COLS) + " |")
-    lines.append("| " + " | ".join([":---:"] * COLS) + " |")
-
-    for i in range(0, len(images), COLS):
-        row = images[i:i + COLS]
-        cells = []
-        for img in row:
-            rel_path = f"{BASE_DIR}/{folder}/{img}" if BASE_DIR != "." else f"{folder}/{img}"
-            encoded_path = urllib.parse.quote(rel_path)
-            cells.append(f'<a href="{encoded_path}"><img src="{encoded_path}" width="280" alt="{img}"/></a>')
-        while len(cells) < COLS:
-            cells.append("")
-        lines.append("| " + " | ".join(cells) + " |")
-
+    lines.append('<p align="center">')
+    for img in images:
+        rel_path = f"{BASE_DIR}/{folder}/{img}" if BASE_DIR != "." else f"{folder}/{img}"
+        encoded = urllib.parse.quote(rel_path)
+        lines.append(
+            f'  <a href="{encoded}">'
+            f'<img src="{encoded}" width="31%" alt="{img}" />'
+            f'</a>'
+        )
+    lines.append("</p>")
     lines.append("")
 
 with open("README.md", "w", encoding="utf-8") as f:
     f.write("\n".join(lines))
 
-print("README.md updated successfully.")
+print(f"Generated README.md with {total_images} wallpapers across {len(gallery_data)} games.")
