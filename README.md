@@ -69,7 +69,7 @@ git clone --depth 1 [https://github.com/pyL1nx/Games-Screenshots-.git](https://g
 
 |  |  |  |
 | :---: | :---: | :---: |
-| <a href="Images/Elden%20Ring/maxresdefault.jpg"><img src="Images/Elden%20Ring/maxresdefault.jpg" width="280" alt="maxresdefault.jpg"/></a> |  |  |
+| <a href="Images/Elden%20Ring/1245620_1.jpg"><img src="Images/Elden%20Ring/1245620_1.jpg" width="280" alt="1245620_1.jpg"/></a> | <a href="Images/Elden%20Ring/1245620_8.jpg"><img src="Images/Elden%20Ring/1245620_8.jpg" width="280" alt="1245620_8.jpg"/></a> | <a href="Images/Elden%20Ring/maxresdefault.jpg"><img src="Images/Elden%20Ring/maxresdefault.jpg" width="280" alt="maxresdefault.jpg"/></a> |
 
 ## Expedition 33
 
