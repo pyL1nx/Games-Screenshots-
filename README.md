@@ -4,7 +4,7 @@
 # Games Gallery | 刻
 Curated, HUD-less virtual photography, captured in-game.
 
-![Images](https://img.shields.io/badge/Images-136-161b22?style=flat-square&labelColor=0d1117) ![Games](https://img.shields.io/badge/Games-16-161b22?style=flat-square&labelColor=0d1117) ![Resolution](https://img.shields.io/badge/Resolution-1080p+-161b22?style=flat-square&labelColor=0d1117)
+![Images](https://img.shields.io/badge/Images-138-161b22?style=flat-square&labelColor=0d1117) ![Games](https://img.shields.io/badge/Games-16-161b22?style=flat-square&labelColor=0d1117) ![Resolution](https://img.shields.io/badge/Resolution-1080p+-161b22?style=flat-square&labelColor=0d1117)
 
 </div>
 
@@ -124,7 +124,8 @@ Curated, HUD-less virtual photography, captured in-game.
 
 |  |  |  |
 | :---: | :---: | :---: |
-| <a href="Images/Kingdom%20Come%20Deliverance%3A%202/download%20%281%29.jpeg"><img src="Images/Kingdom%20Come%20Deliverance%3A%202/download%20%281%29.jpeg" width="280" alt="download (1).jpeg"/></a> | <a href="Images/Kingdom%20Come%20Deliverance%3A%202/download%20%282%29.jpeg"><img src="Images/Kingdom%20Come%20Deliverance%3A%202/download%20%282%29.jpeg" width="280" alt="download (2).jpeg"/></a> | <a href="Images/Kingdom%20Come%20Deliverance%3A%202/download%20%283%29.jpeg"><img src="Images/Kingdom%20Come%20Deliverance%3A%202/download%20%283%29.jpeg" width="280" alt="download (3).jpeg"/></a> |
+| <a href="Images/Kingdom%20Come%20Deliverance%3A%202/IMG-20260929-WA0010.jpg"><img src="Images/Kingdom%20Come%20Deliverance%3A%202/IMG-20260929-WA0010.jpg" width="280" alt="IMG-20260929-WA0010.jpg"/></a> | <a href="Images/Kingdom%20Come%20Deliverance%3A%202/IMG-20260929-WA0011.jpg"><img src="Images/Kingdom%20Come%20Deliverance%3A%202/IMG-20260929-WA0011.jpg" width="280" alt="IMG-20260929-WA0011.jpg"/></a> | <a href="Images/Kingdom%20Come%20Deliverance%3A%202/download%20%281%29.jpeg"><img src="Images/Kingdom%20Come%20Deliverance%3A%202/download%20%281%29.jpeg" width="280" alt="download (1).jpeg"/></a> |
+| <a href="Images/Kingdom%20Come%20Deliverance%3A%202/download%20%282%29.jpeg"><img src="Images/Kingdom%20Come%20Deliverance%3A%202/download%20%282%29.jpeg" width="280" alt="download (2).jpeg"/></a> | <a href="Images/Kingdom%20Come%20Deliverance%3A%202/download%20%283%29.jpeg"><img src="Images/Kingdom%20Come%20Deliverance%3A%202/download%20%283%29.jpeg" width="280" alt="download (3).jpeg"/></a> |  |
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
 
