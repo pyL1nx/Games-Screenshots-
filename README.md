@@ -10,6 +10,7 @@ git clone --depth 1 [https://github.com/pyL1nx/Games-Screenshots-.git](https://g
 ## Jump to Game
 - [Assassin'S Creed : Unity](#assassin's-creed--unity)
 - [Banishers   Ghost Of New Eden](#banishers---ghost-of-new-eden)
+- [Black Myth Wukong](#black-myth-wukong)
 - [Bloodborne](#bloodborne)
 - [Crimson Desert](#crimson-desert)
 - [Cyberpunk 2077](#cyberpunk-2077)
@@ -42,6 +43,12 @@ git clone --depth 1 [https://github.com/pyL1nx/Games-Screenshots-.git](https://g
 | <a href="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261221162302_1.jpg"><img src="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261221162302_1.jpg" width="280" alt="20261221162302_1.jpg"/></a> | <a href="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261221162901_1.jpg"><img src="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261221162901_1.jpg" width="280" alt="20261221162901_1.jpg"/></a> | <a href="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261221173119_1.jpg"><img src="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261221173119_1.jpg" width="280" alt="20261221173119_1.jpg"/></a> |
 | <a href="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261221174630_1.jpg"><img src="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261221174630_1.jpg" width="280" alt="20261221174630_1.jpg"/></a> | <a href="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261222165748_1.jpg"><img src="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261222165748_1.jpg" width="280" alt="20261222165748_1.jpg"/></a> | <a href="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261222170132_1.jpg"><img src="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261222170132_1.jpg" width="280" alt="20261222170132_1.jpg"/></a> |
 | <a href="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261225160903_1.jpg"><img src="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261225160903_1.jpg" width="280" alt="20261225160903_1.jpg"/></a> | <a href="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261225162028_1.jpg"><img src="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261225162028_1.jpg" width="280" alt="20261225162028_1.jpg"/></a> | <a href="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261227214540_1.jpg"><img src="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261227214540_1.jpg" width="280" alt="20261227214540_1.jpg"/></a> |
+
+## Black Myth Wukong
+
+|  |  |  |
+| :---: | :---: | :---: |
+| <a href="Images/Black%20Myth%20Wukong/2358720_2.jpg"><img src="Images/Black%20Myth%20Wukong/2358720_2.jpg" width="280" alt="2358720_2.jpg"/></a> | <a href="Images/Black%20Myth%20Wukong/2358720_7.jpg"><img src="Images/Black%20Myth%20Wukong/2358720_7.jpg" width="280" alt="2358720_7.jpg"/></a> |  |
 
 ## Bloodborne
 
