@@ -84,7 +84,7 @@ git clone --depth 1 [https://github.com/pyL1nx/Games-Screenshots-.git](https://g
 |  |  |  |
 | :---: | :---: | :---: |
 | <a href="Images/Lies%20Of%20P/1627720_20.jpg"><img src="Images/Lies%20Of%20P/1627720_20.jpg" width="280" alt="1627720_20.jpg"/></a> | <a href="Images/Lies%20Of%20P/1627720_23.jpg"><img src="Images/Lies%20Of%20P/1627720_23.jpg" width="280" alt="1627720_23.jpg"/></a> | <a href="Images/Lies%20Of%20P/1627720_26.jpg"><img src="Images/Lies%20Of%20P/1627720_26.jpg" width="280" alt="1627720_26.jpg"/></a> |
-| <a href="Images/Lies%20Of%20P/20260926173359_1.jpg"><img src="Images/Lies%20Of%20P/20260926173359_1.jpg" width="280" alt="20260926173359_1.jpg"/></a> | <a href="Images/Lies%20Of%20P/20260926173445_1.jpg"><img src="Images/Lies%20Of%20P/20260926173445_1.jpg" width="280" alt="20260926173445_1.jpg"/></a> | <a href="Images/Lies%20Of%20P/20260926173607_1.jpg"><img src="Images/Lies%20Of%20P/20260926173607_1.jpg" width="280" alt="20260926173607_1.jpg"/></a> |
+| <a href="Images/Lies%20Of%20P/20260926173359_1.jpg"><img src="Images/Lies%20Of%20P/20260926173359_1.jpg" width="280" alt="20260926173359_1.jpg"/></a> | <a href="Images/Lies%20Of%20P/20260926173445_1.jpg"><img src="Images/Lies%20Of%20P/20260926173445_1.jpg" width="280" alt="20260926173445_1.jpg"/></a> |  |
 
 ## Mortal Shell 2
 
