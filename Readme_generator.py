@@ -59,7 +59,7 @@ lines = [
     "",
 ]
 
-# Clean vertical bulleted list with image counts
+# Clean vertical list without numbers
 for folder, title, images in gallery_data:
     anchor = title.lower().replace(" ", "-").replace(":", "").replace("'", "")
     lines.append(f"- [{title}](#{anchor})")
@@ -68,31 +68,33 @@ lines.append("")
 lines.append("---")
 lines.append("")
 
+# Markdown table boxes around images
 for folder, title, images in gallery_data:
     lines.append(f"## {title}")
     lines.append("")
 
-    if len(images) == 2:
-        width = "48%"
-    elif len(images) == 1:
-        width = "70%"
-    else:
-        width = "31%"
+    # Match column count for 1- or 2-image games so there's no awkward empty box
+    cols = 2 if len(images) == 2 else (1 if len(images) == 1 else 3)
+    img_width = 420 if cols == 2 else (600 if cols == 1 else 280)
 
-    lines.append('<p align="left">')
-    for img in images:
-        rel_path = f"{BASE_DIR}/{folder}/{img}" if BASE_DIR != "." else f"{folder}/{img}"
-        encoded = urllib.parse.quote(rel_path)
-        lines.append(
-            f'  <a href="{encoded}">'
-            f'<img src="{encoded}" width="{width}" alt="{img}" />'
-            f'</a>&nbsp;'
-        )
-    lines.append("</p>")
-    lines.append("")
-    lines.append("<br>")
-    lines.append("")
-    lines.append("---")
+    lines.append("| " + " | ".join([""] * cols) + " |")
+    lines.append("| " + " | ".join([":---:"] * cols) + " |")
+
+    for i in range(0, len(images), cols):
+        row = images[i:i + cols]
+        cells = []
+        for img in row:
+            rel_path = f"{BASE_DIR}/{folder}/{img}" if BASE_DIR != "." else f"{folder}/{img}"
+            encoded = urllib.parse.quote(rel_path)
+            cells.append(
+                f'<a href="{encoded}">'
+                f'<img src="{encoded}" width="{img_width}" alt="{img}"/>'
+                f'</a>'
+            )
+        while len(cells) < cols:
+            cells.append("")
+        lines.append("| " + " | ".join(cells) + " |")
+
     lines.append("")
 
 with open("README.md", "w", encoding="utf-8") as f:
