@@ -59,7 +59,7 @@ if BANNER_PATH.is_file():
     ])
 
 lines.extend([
-    "# Aesthetic Game Screenshots",
+    "# Games Gallery | 刻",
     "Curated, HUD-less virtual photography, captured in-game.",
     "",
     f'![Images](https://img.shields.io/badge/Images-{total_images}-161b22?style=flat-square&labelColor=0d1117) '
