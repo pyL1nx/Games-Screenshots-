@@ -17,6 +17,7 @@ git clone --depth 1 [https://github.com/pyL1nx/Games-Screenshots-.git](https://g
 - [Ghost Of Tsushima](#ghost-of-tsushima)
 - [Lies Of P](#lies-of-p)
 - [Mortal Shell 2](#mortal-shell-2)
+- [Nier Automata](#nier-automata)
 - [Phantam Blade Zero](#phantam-blade-zero)
 - [Pragmata](#pragmata)
 - [Uncharted   Lost Legacy](#uncharted---lost-legacy)
@@ -94,6 +95,12 @@ git clone --depth 1 [https://github.com/pyL1nx/Games-Screenshots-.git](https://g
 | <a href="Images/Mortal%20Shell%202/IMG-20261112-WA0004.jpg"><img src="Images/Mortal%20Shell%202/IMG-20261112-WA0004.jpg" width="280" alt="IMG-20261112-WA0004.jpg"/></a> | <a href="Images/Mortal%20Shell%202/IMG-20261116-WA0004.jpg"><img src="Images/Mortal%20Shell%202/IMG-20261116-WA0004.jpg" width="280" alt="IMG-20261116-WA0004.jpg"/></a> | <a href="Images/Mortal%20Shell%202/IMG-20261117-WA0008.jpg"><img src="Images/Mortal%20Shell%202/IMG-20261117-WA0008.jpg" width="280" alt="IMG-20261117-WA0008.jpg"/></a> |
 | <a href="Images/Mortal%20Shell%202/IMG-20261117-WA0010.jpg"><img src="Images/Mortal%20Shell%202/IMG-20261117-WA0010.jpg" width="280" alt="IMG-20261117-WA0010.jpg"/></a> | <a href="Images/Mortal%20Shell%202/IMG_20261112_004315.jpg"><img src="Images/Mortal%20Shell%202/IMG_20261112_004315.jpg" width="280" alt="IMG_20261112_004315.jpg"/></a> | <a href="Images/Mortal%20Shell%202/IMG_20261121_234305.jpg"><img src="Images/Mortal%20Shell%202/IMG_20261121_234305.jpg" width="280" alt="IMG_20261121_234305.jpg"/></a> |
 | <a href="Images/Mortal%20Shell%202/IMG_20261125_014848.jpg"><img src="Images/Mortal%20Shell%202/IMG_20261125_014848.jpg" width="280" alt="IMG_20261125_014848.jpg"/></a> | <a href="Images/Mortal%20Shell%202/IMG_20261125_014943.jpg"><img src="Images/Mortal%20Shell%202/IMG_20261125_014943.jpg" width="280" alt="IMG_20261125_014943.jpg"/></a> |  |
+
+## Nier Automata
+
+|  |  |  |
+| :---: | :---: | :---: |
+| <a href="Images/Nier%20Automata/IMG-20260816-WA0034.jpg"><img src="Images/Nier%20Automata/IMG-20260816-WA0034.jpg" width="280" alt="IMG-20260816-WA0034.jpg"/></a> | <a href="Images/Nier%20Automata/download%20%2810%29.jpeg"><img src="Images/Nier%20Automata/download%20%2810%29.jpeg" width="280" alt="download (10).jpeg"/></a> |  |
 
 ## Phantam Blade Zero
 
