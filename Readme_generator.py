@@ -1,3 +1,4 @@
+
 import re
 import urllib.parse
 from pathlib import Path
@@ -79,7 +80,7 @@ lines.extend(["", "---", ""])
 for folder, title, images in gallery_data:
     lines.extend([f"## {title}", ""])
 
-    img_width = "47%" if len(images) == 2 else ("70%" if len(images) == 1 else "30%")
+    img_width = 310 if len(images) == 2 else (500 if len(images) == 1 else 195)
 
     lines.append('<p align="left">')
     for img in images:
