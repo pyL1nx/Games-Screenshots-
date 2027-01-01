@@ -2,7 +2,7 @@ import os
 import urllib.parse
 
 # Change this to "." if your game folders are in the root instead of inside "images/"
-BASE_DIR = "images"
+BASE_DIR = "Images"
 EXTENSIONS = (".png", ".jpg", ".jpeg", ".webp")
 COLS = 3
 
