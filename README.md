@@ -8,11 +8,6 @@ Curated, HUD-less virtual photography, captured in-game.
 
 </div>
 
-## Quick Clone
-```bash
-git clone --depth 1 https://github.com/pyL1nx/Games-Screenshots-.git
-```
-
 ## Jump to Game
 
 - [Assassin's Creed: Unity](#assassins-creed-unity)
