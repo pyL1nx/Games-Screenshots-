@@ -41,10 +41,10 @@ repo_url = "https://github.com/pyL1nx/Games-Screenshots-.git"
 lines = [
     '<div align="center">',
     "",
-    "# Aesthetic Game Wallpapers",
-    "Curated, HUD-less virtual photography and desktop wallpapers captured in-game.",
+    "# Aesthetic Game Screenshots",
+    "Curated, HUD-less virtual photography , captured in-game.",
     "",
-    f'![Wallpapers](https://img.shields.io/badge/Wallpapers-{total_images}-8b5cf6?style=for-the-badge) '
+    f'![Images](https://img.shields.io/badge/Wallpapers-{total_images}-8b5cf6?style=for-the-badge) '
     f'![Games](https://img.shields.io/badge/Games-{len(gallery_data)}-0ea5e9?style=for-the-badge) '
     '![Resolution](https://img.shields.io/badge/Resolution-1080p-10b981?style=for-the-badge)',
     "",
