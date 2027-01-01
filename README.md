@@ -88,7 +88,7 @@ git clone --depth 1 [https://github.com/pyL1nx/Games-Screenshots-.git](https://g
 
 |  |  |  |
 | :---: | :---: | :---: |
-| <a href="Images/Kingdom%20Come%20Deliverance%3A%202/download%20%282%29.jpeg"><img src="Images/Kingdom%20Come%20Deliverance%3A%202/download%20%282%29.jpeg" width="280" alt="download (2).jpeg"/></a> | <a href="Images/Kingdom%20Come%20Deliverance%3A%202/download%20%283%29.jpeg"><img src="Images/Kingdom%20Come%20Deliverance%3A%202/download%20%283%29.jpeg" width="280" alt="download (3).jpeg"/></a> |  |
+| <a href="Images/Kingdom%20Come%20Deliverance%3A%202/download%20%281%29.jpeg"><img src="Images/Kingdom%20Come%20Deliverance%3A%202/download%20%281%29.jpeg" width="280" alt="download (1).jpeg"/></a> | <a href="Images/Kingdom%20Come%20Deliverance%3A%202/download%20%282%29.jpeg"><img src="Images/Kingdom%20Come%20Deliverance%3A%202/download%20%282%29.jpeg" width="280" alt="download (2).jpeg"/></a> | <a href="Images/Kingdom%20Come%20Deliverance%3A%202/download%20%283%29.jpeg"><img src="Images/Kingdom%20Come%20Deliverance%3A%202/download%20%283%29.jpeg" width="280" alt="download (3).jpeg"/></a> |
 
 ## Lies Of P
 
