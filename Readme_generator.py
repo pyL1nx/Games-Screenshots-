@@ -22,7 +22,6 @@ def clean_title(name: str) -> str:
 
 
 def github_anchor(title: str) -> str:
-    # Matches GitHub's exact heading anchor generation
     anchor = title.lower().strip()
     anchor = re.sub(r"[^\w\s-]", "", anchor)
     return re.sub(r"\s+", "-", anchor)
@@ -81,23 +80,19 @@ for folder, title, images in gallery_data:
     lines.extend([f"## {title}", ""])
 
     cols = 2 if len(images) == 2 else (1 if len(images) == 1 else 3)
-    img_width = 420 if cols == 2 else (600 if cols == 1 else 280)
+    img_width = 370 if cols == 2 else (550 if cols == 1 else 240)
 
-    lines.append("| " + " | ".join([""] * cols) + " |")
-    lines.append("| " + " | ".join([":---:"] * cols) + " |")
-
-    for i in range(0, len(images), cols):
-        row = images[i:i + cols]
-        cells = []
-        for img in row:
-            encoded = urllib.parse.quote(img.as_posix())
-            cells.append(
-                f'<kbd><a href="{encoded}">'
-                f'<img src="{encoded}" width="{img_width}" alt="{img.name}"/>'
-                f'</a></kbd>'
-            )
-        cells.extend([""] * (cols - len(cells)))
-        lines.append("| " + " | ".join(cells) + " |")
+    lines.append('<p align="left">')
+    for i, img in enumerate(images, 1):
+        encoded = urllib.parse.quote(img.as_posix())
+        lines.append(
+            f'  <kbd><a href="{encoded}">'
+            f'<img src="{encoded}" width="{img_width}" alt="{img.name}"/>'
+            f'</a></kbd>'
+        )
+        if i % cols == 0 and i != len(images):
+            lines.append("  <br>")
+    lines.append("</p>")
 
     lines.extend([
         "",
