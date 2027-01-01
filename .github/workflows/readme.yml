@@ -9,7 +9,7 @@ on:
       - '**.jpg'
       - '**.jpeg'
       - '**.webp'
-      - 'readme_generator.py'
+      - 'Readme_generator.py'
   workflow_dispatch:
 
 permissions:
@@ -28,7 +28,7 @@ jobs:
           python-version: '3.x'
 
       - name: Generate README
-        run: python readme_generator.py
+        run: python Readme_generator.py
 
       - name: Commit updated README
         run: |
