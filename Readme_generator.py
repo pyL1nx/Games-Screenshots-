@@ -54,7 +54,7 @@ lines = [
 if BANNER_PATH.is_file():
     encoded_banner = urllib.parse.quote(BANNER_PATH.as_posix())
     lines.extend([
-        f'<img src="{encoded_banner}" width="100%" alt="Banner"/>',
+        f'<kbd><img src="{encoded_banner}" width="100%" alt="Banner"/></kbd>',
         "",
     ])
 
