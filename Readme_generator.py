@@ -62,7 +62,7 @@ lines = [
 # Clean vertical bulleted list with image counts
 for folder, title, images in gallery_data:
     anchor = title.lower().replace(" ", "-").replace(":", "").replace("'", "")
-    lines.append(f"- [{title}](#{anchor}) ({len(images)})")
+    lines.append(f"- [{title}](#{anchor})")
 
 lines.append("")
 lines.append("---")
