@@ -8,7 +8,7 @@ IGNORE_DIRS = {".git", ".github", "__pycache__"}
 REPO_URL = "https://github.com/pyL1nx/Games-Screenshots-.git"
 
 # Set your B&W hero banner path here (relative to repo root)
-BANNER_PATH = Path("Images/Expedition 33/YOUR_BW_IMAGE.jpg")
+BANNER_PATH = Path("Images/Background.png")
 
 
 def clean_title(name: str) -> str:
