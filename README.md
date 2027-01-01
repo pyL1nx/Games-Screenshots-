@@ -19,6 +19,7 @@ git clone --depth 1 [https://github.com/pyL1nx/Games-Screenshots-.git](https://g
 - [Mortal Shell 2](#mortal-shell-2)
 - [Phantam Blade Zero](#phantam-blade-zero)
 - [Pragmata](#pragmata)
+- [Uncharted   Lost Legacy](#uncharted---lost-legacy)
 
 ## Assassin'S Creed : Unity
 
@@ -115,3 +116,9 @@ git clone --depth 1 [https://github.com/pyL1nx/Games-Screenshots-.git](https://g
 | <a href="Images/Pragmata/3357650_27.jpg"><img src="Images/Pragmata/3357650_27.jpg" width="280" alt="3357650_27.jpg"/></a> | <a href="Images/Pragmata/3357650_73.jpg"><img src="Images/Pragmata/3357650_73.jpg" width="280" alt="3357650_73.jpg"/></a> | <a href="Images/Pragmata/3357650_97.jpg"><img src="Images/Pragmata/3357650_97.jpg" width="280" alt="3357650_97.jpg"/></a> |
 | <a href="Images/Pragmata/IMG_20261129_191233.jpg"><img src="Images/Pragmata/IMG_20261129_191233.jpg" width="280" alt="IMG_20261129_191233.jpg"/></a> | <a href="Images/Pragmata/IMG_20261129_191324.jpg"><img src="Images/Pragmata/IMG_20261129_191324.jpg" width="280" alt="IMG_20261129_191324.jpg"/></a> | <a href="Images/Pragmata/IMG_20261129_191344.jpg"><img src="Images/Pragmata/IMG_20261129_191344.jpg" width="280" alt="IMG_20261129_191344.jpg"/></a> |
 | <a href="Images/Pragmata/IMG_20261129_191415.jpg"><img src="Images/Pragmata/IMG_20261129_191415.jpg" width="280" alt="IMG_20261129_191415.jpg"/></a> |  |  |
+
+## Uncharted   Lost Legacy
+
+|  |  |  |
+| :---: | :---: | :---: |
+| <a href="Images/Uncharted%20-%20Lost%20Legacy/%20IMG-20261025-WA0011.jpg"><img src="Images/Uncharted%20-%20Lost%20Legacy/%20IMG-20261025-WA0011.jpg" width="280" alt=" IMG-20261025-WA0011.jpg"/></a> |  |  |
