@@ -1,7 +1,7 @@
 <a id="top"></a>
 <div align="center">
 
-<img src="Images/BG.png" width="100%" alt="Banner"/>
+<kbd><img src="Images/BG.png" width="100%" alt="Banner"/></kbd>
 
 # Games Gallery | 刻
 Curated, HUD-less virtual photography, captured in-game.
