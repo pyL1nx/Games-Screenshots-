@@ -79,19 +79,16 @@ lines.extend(["", "---", ""])
 for folder, title, images in gallery_data:
     lines.extend([f"## {title}", ""])
 
-    cols = 2 if len(images) == 2 else (1 if len(images) == 1 else 3)
-    img_width = 370 if cols == 2 else (550 if cols == 1 else 240)
+    img_width = "47%" if len(images) == 2 else ("70%" if len(images) == 1 else "30%")
 
     lines.append('<p align="left">')
-    for i, img in enumerate(images, 1):
+    for img in images:
         encoded = urllib.parse.quote(img.as_posix())
         lines.append(
             f'  <kbd><a href="{encoded}">'
             f'<img src="{encoded}" width="{img_width}" alt="{img.name}"/>'
             f'</a></kbd>'
         )
-        if i % cols == 0 and i != len(images):
-            lines.append("  <br>")
     lines.append("</p>")
 
     lines.extend([
