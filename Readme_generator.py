@@ -1,79 +1,90 @@
-import os
+import re
 import urllib.parse
+from pathlib import Path
 
-BASE_DIR = "Images"
-EXTENSIONS = (".png", ".jpg", ".jpeg", ".webp")
+BASE_DIR = Path("Images") if Path("Images").is_dir() else Path(".")
+EXTENSIONS = {".png", ".jpg", ".jpeg", ".webp"}
+IGNORE_DIRS = {".git", ".github", "__pycache__"}
+REPO_URL = "https://github.com/pyL1nx/Games-Screenshots-.git"
 
-if not os.path.isdir(BASE_DIR):
-    BASE_DIR = "."
+# Set your B&W hero banner path here (relative to repo root)
+BANNER_PATH = Path("Images/Expedition 33/YOUR_BW_IMAGE.jpg")
 
-ignore_dirs = {".git", ".github", "__pycache__"}
-
-game_folders = sorted([
-    d for d in os.listdir(BASE_DIR)
-    if os.path.isdir(os.path.join(BASE_DIR, d)) and d not in ignore_dirs
-])
 
 def clean_title(name: str) -> str:
-    title = name.replace("-", " ").replace("_", " ")
-    words = []
-    for w in title.split():
-        if w.lower() in {"of", "the", "and"} and words:
-            words.append(w.lower())
-        else:
-            words.append(w[0].upper() + w[1:] if len(w) > 1 else w.upper())
-    return " ".join(words).replace(" : ", ": ").replace("'S", "'s")
+    minor_words = {"of", "the", "and", "in", "on", "to"}
+    words = name.replace("-", " ").replace("_", " ").split()
+    formatted = [
+        w.lower() if (w.lower() in minor_words and i > 0) else (w[0].upper() + w[1:])
+        for i, w in enumerate(words)
+    ]
+    return " ".join(formatted).replace(" : ", ": ").replace("'S", "'s")
 
-total_images = 0
+
+def github_anchor(title: str) -> str:
+    # Matches GitHub's exact heading anchor generation
+    anchor = title.lower().strip()
+    anchor = re.sub(r"[^\w\s-]", "", anchor)
+    return re.sub(r"\s+", "-", anchor)
+
+
+game_folders = sorted(
+    d for d in BASE_DIR.iterdir()
+    if d.is_dir() and d.name not in IGNORE_DIRS
+)
+
 gallery_data = []
+total_images = 0
+
 for folder in game_folders:
-    folder_path = os.path.join(BASE_DIR, folder)
-    images = sorted([
-        f for f in os.listdir(folder_path)
-        if f.lower().endswith(EXTENSIONS)
-    ])
+    images = sorted(
+        f for f in folder.iterdir()
+        if f.is_file() and f.suffix.lower() in EXTENSIONS
+    )
     if images:
         total_images += len(images)
-        gallery_data.append((folder, clean_title(folder), images))
-
-repo_url = "https://github.com/pyL1nx/Games-Screenshots-.git"
+        gallery_data.append((folder, clean_title(folder.name), images))
 
 lines = [
+    '<a id="top"></a>',
     '<div align="center">',
     "",
+]
+
+if BANNER_PATH.is_file():
+    encoded_banner = urllib.parse.quote(BANNER_PATH.as_posix())
+    lines.extend([
+        f'<img src="{encoded_banner}" width="100%" alt="Banner"/>',
+        "",
+    ])
+
+lines.extend([
     "# Aesthetic Game Screenshots",
-    "Curated, HUD-less virtual photography , captured in-game.",
+    "Curated, HUD-less virtual photography, captured in-game.",
     "",
-    f'![Images](https://img.shields.io/badge/Images-{total_images}-8b5cf6?style=for-the-badge) '
-    f'![Games](https://img.shields.io/badge/Games-{len(gallery_data)}-0ea5e9?style=for-the-badge) '
-    '![Resolution](https://img.shields.io/badge/Resolution-1080p+-10b981?style=for-the-badge)',
+    f'![Images](https://img.shields.io/badge/Images-{total_images}-161b22?style=flat-square&labelColor=0d1117) '
+    f'![Games](https://img.shields.io/badge/Games-{len(gallery_data)}-161b22?style=flat-square&labelColor=0d1117) '
+    '![Resolution](https://img.shields.io/badge/Resolution-1080p+-161b22?style=flat-square&labelColor=0d1117)',
     "",
     "</div>",
     "",
     "## Quick Clone",
     "```bash",
-    f"git clone --depth 1 {repo_url}",
+    f"git clone --depth 1 {REPO_URL}",
     "```",
     "",
     "## Jump to Game",
     "",
-]
+])
 
-# Clean vertical list without numbers
+for _, title, _ in gallery_data:
+    lines.append(f"- [{title}](#{github_anchor(title)})")
+
+lines.extend(["", "---", ""])
+
 for folder, title, images in gallery_data:
-    anchor = title.lower().replace(" ", "-").replace(":", "").replace("'", "")
-    lines.append(f"- [{title}](#{anchor})")
+    lines.extend([f"## {title}", ""])
 
-lines.append("")
-lines.append("---")
-lines.append("")
-
-# Markdown table boxes around images
-for folder, title, images in gallery_data:
-    lines.append(f"## {title}")
-    lines.append("")
-
-    # Match column count for 1- or 2-image games so there's no awkward empty box
     cols = 2 if len(images) == 2 else (1 if len(images) == 1 else 3)
     img_width = 420 if cols == 2 else (600 if cols == 1 else 280)
 
@@ -84,20 +95,20 @@ for folder, title, images in gallery_data:
         row = images[i:i + cols]
         cells = []
         for img in row:
-            rel_path = f"{BASE_DIR}/{folder}/{img}" if BASE_DIR != "." else f"{folder}/{img}"
-            encoded = urllib.parse.quote(rel_path)
+            encoded = urllib.parse.quote(img.as_posix())
             cells.append(
                 f'<a href="{encoded}">'
-                f'<img src="{encoded}" width="{img_width}" alt="{img}"/>'
+                f'<img src="{encoded}" width="{img_width}" alt="{img.name}"/>'
                 f'</a>'
             )
-        while len(cells) < cols:
-            cells.append("")
+        cells.extend([""] * (cols - len(cells)))
         lines.append("| " + " | ".join(cells) + " |")
 
-    lines.append("")
+    lines.extend([
+        "",
+        '<p align="right"><a href="#top">↑ Back to top</a></p>',
+        "",
+    ])
 
-with open("README.md", "w", encoding="utf-8") as f:
-    f.write("\n".join(lines))
-
-print(f"Generated README.md with {total_images} wallpapers across {len(gallery_data)} games.")
+Path("README.md").write_text("\n".join(lines), encoding="utf-8")
+print(f"Generated README.md with {total_images} images across {len(gallery_data)} games.")
