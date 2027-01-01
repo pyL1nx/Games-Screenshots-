@@ -1,9 +1,10 @@
+<a id="top"></a>
 <div align="center">
 
 # Aesthetic Game Screenshots
-Curated, HUD-less virtual photography , captured in-game.
+Curated, HUD-less virtual photography, captured in-game.
 
-![Images](https://img.shields.io/badge/Images-136-8b5cf6?style=for-the-badge) ![Games](https://img.shields.io/badge/Games-16-0ea5e9?style=for-the-badge) ![Resolution](https://img.shields.io/badge/Resolution-1080p+-10b981?style=for-the-badge)
+![Images](https://img.shields.io/badge/Images-136-161b22?style=flat-square&labelColor=0d1117) ![Games](https://img.shields.io/badge/Games-16-161b22?style=flat-square&labelColor=0d1117) ![Resolution](https://img.shields.io/badge/Resolution-1080p+-161b22?style=flat-square&labelColor=0d1117)
 
 </div>
 
@@ -40,6 +41,8 @@ git clone --depth 1 https://github.com/pyL1nx/Games-Screenshots-.git
 | <a href="Images/Assassin%27s%20Creed%20%3A%20Unity/IMG-20261213-WA0006.jpg"><img src="Images/Assassin%27s%20Creed%20%3A%20Unity/IMG-20261213-WA0006.jpg" width="280" alt="IMG-20261213-WA0006.jpg"/></a> | <a href="Images/Assassin%27s%20Creed%20%3A%20Unity/IMG-20261213-WA0007.jpg"><img src="Images/Assassin%27s%20Creed%20%3A%20Unity/IMG-20261213-WA0007.jpg" width="280" alt="IMG-20261213-WA0007.jpg"/></a> | <a href="Images/Assassin%27s%20Creed%20%3A%20Unity/IMG-20261213-WA0008.jpg"><img src="Images/Assassin%27s%20Creed%20%3A%20Unity/IMG-20261213-WA0008.jpg" width="280" alt="IMG-20261213-WA0008.jpg"/></a> |
 | <a href="Images/Assassin%27s%20Creed%20%3A%20Unity/IMG-20261213-WA0009.jpg"><img src="Images/Assassin%27s%20Creed%20%3A%20Unity/IMG-20261213-WA0009.jpg" width="280" alt="IMG-20261213-WA0009.jpg"/></a> | <a href="Images/Assassin%27s%20Creed%20%3A%20Unity/IMG-20261213-WA0010.jpg"><img src="Images/Assassin%27s%20Creed%20%3A%20Unity/IMG-20261213-WA0010.jpg" width="280" alt="IMG-20261213-WA0010.jpg"/></a> | <a href="Images/Assassin%27s%20Creed%20%3A%20Unity/IMG-20261213-WA0013.jpg"><img src="Images/Assassin%27s%20Creed%20%3A%20Unity/IMG-20261213-WA0013.jpg" width="280" alt="IMG-20261213-WA0013.jpg"/></a> |
 
+<p align="right"><a href="#top">↑ Back to top</a></p>
+
 ## Banishers Ghost of New Eden
 
 |  |  |  |
@@ -52,11 +55,15 @@ git clone --depth 1 https://github.com/pyL1nx/Games-Screenshots-.git
 | <a href="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261221174630_1.jpg"><img src="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261221174630_1.jpg" width="280" alt="20261221174630_1.jpg"/></a> | <a href="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261222165748_1.jpg"><img src="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261222165748_1.jpg" width="280" alt="20261222165748_1.jpg"/></a> | <a href="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261222170132_1.jpg"><img src="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261222170132_1.jpg" width="280" alt="20261222170132_1.jpg"/></a> |
 | <a href="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261225160903_1.jpg"><img src="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261225160903_1.jpg" width="280" alt="20261225160903_1.jpg"/></a> | <a href="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261225162028_1.jpg"><img src="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261225162028_1.jpg" width="280" alt="20261225162028_1.jpg"/></a> | <a href="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261227214540_1.jpg"><img src="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261227214540_1.jpg" width="280" alt="20261227214540_1.jpg"/></a> |
 
+<p align="right"><a href="#top">↑ Back to top</a></p>
+
 ## Black Myth Wukong
 
 |  |  |
 | :---: | :---: |
 | <a href="Images/Black%20Myth%20Wukong/2358720_2.jpg"><img src="Images/Black%20Myth%20Wukong/2358720_2.jpg" width="420" alt="2358720_2.jpg"/></a> | <a href="Images/Black%20Myth%20Wukong/2358720_7.jpg"><img src="Images/Black%20Myth%20Wukong/2358720_7.jpg" width="420" alt="2358720_7.jpg"/></a> |
+
+<p align="right"><a href="#top">↑ Back to top</a></p>
 
 ## Bloodborne
 
@@ -66,6 +73,8 @@ git clone --depth 1 https://github.com/pyL1nx/Games-Screenshots-.git
 | <a href="Images/Bloodborne/Screenshot%202026-10-19%20233906.png"><img src="Images/Bloodborne/Screenshot%202026-10-19%20233906.png" width="280" alt="Screenshot 2026-10-19 233906.png"/></a> | <a href="Images/Bloodborne/Screenshot%202026-10-19%20233916.png"><img src="Images/Bloodborne/Screenshot%202026-10-19%20233916.png" width="280" alt="Screenshot 2026-10-19 233916.png"/></a> | <a href="Images/Bloodborne/Screenshot%202026-10-19%20234004.png"><img src="Images/Bloodborne/Screenshot%202026-10-19%20234004.png" width="280" alt="Screenshot 2026-10-19 234004.png"/></a> |
 | <a href="Images/Bloodborne/Screenshot%202026-10-19%20234009.png"><img src="Images/Bloodborne/Screenshot%202026-10-19%20234009.png" width="280" alt="Screenshot 2026-10-19 234009.png"/></a> | <a href="Images/Bloodborne/Screenshot%202026-10-19%20234038.png"><img src="Images/Bloodborne/Screenshot%202026-10-19%20234038.png" width="280" alt="Screenshot 2026-10-19 234038.png"/></a> |  |
 
+<p align="right"><a href="#top">↑ Back to top</a></p>
+
 ## Crimson Desert
 
 |  |  |  |
@@ -74,17 +83,23 @@ git clone --depth 1 https://github.com/pyL1nx/Games-Screenshots-.git
 | <a href="Images/Crimson%20Desert/screenshot_2026-03-21_173551.png"><img src="Images/Crimson%20Desert/screenshot_2026-03-21_173551.png" width="280" alt="screenshot_2026-03-21_173551.png"/></a> | <a href="Images/Crimson%20Desert/screenshot_2026-03-23_145106.png"><img src="Images/Crimson%20Desert/screenshot_2026-03-23_145106.png" width="280" alt="screenshot_2026-03-23_145106.png"/></a> | <a href="Images/Crimson%20Desert/screenshot_2026-12-02_103612.png"><img src="Images/Crimson%20Desert/screenshot_2026-12-02_103612.png" width="280" alt="screenshot_2026-12-02_103612.png"/></a> |
 | <a href="Images/Crimson%20Desert/screenshot_2026-12-02_103659.png"><img src="Images/Crimson%20Desert/screenshot_2026-12-02_103659.png" width="280" alt="screenshot_2026-12-02_103659.png"/></a> | <a href="Images/Crimson%20Desert/screenshot_2026-12-02_142909.png"><img src="Images/Crimson%20Desert/screenshot_2026-12-02_142909.png" width="280" alt="screenshot_2026-12-02_142909.png"/></a> | <a href="Images/Crimson%20Desert/screenshot_2026-12-09_215649.png"><img src="Images/Crimson%20Desert/screenshot_2026-12-09_215649.png" width="280" alt="screenshot_2026-12-09_215649.png"/></a> |
 
+<p align="right"><a href="#top">↑ Back to top</a></p>
+
 ## Cyberpunk 2077
 
 |  |  |
 | :---: | :---: |
 | <a href="Images/Cyberpunk%202077/IMG-20260720-WA0033.jpg"><img src="Images/Cyberpunk%202077/IMG-20260720-WA0033.jpg" width="420" alt="IMG-20260720-WA0033.jpg"/></a> | <a href="Images/Cyberpunk%202077/Screenshot%202026-07-21%20224717.png"><img src="Images/Cyberpunk%202077/Screenshot%202026-07-21%20224717.png" width="420" alt="Screenshot 2026-07-21 224717.png"/></a> |
 
+<p align="right"><a href="#top">↑ Back to top</a></p>
+
 ## Elden Ring
 
 |  |  |  |
 | :---: | :---: | :---: |
 | <a href="Images/Elden%20Ring/1245620_1.jpg"><img src="Images/Elden%20Ring/1245620_1.jpg" width="280" alt="1245620_1.jpg"/></a> | <a href="Images/Elden%20Ring/1245620_8.jpg"><img src="Images/Elden%20Ring/1245620_8.jpg" width="280" alt="1245620_8.jpg"/></a> | <a href="Images/Elden%20Ring/maxresdefault.jpg"><img src="Images/Elden%20Ring/maxresdefault.jpg" width="280" alt="maxresdefault.jpg"/></a> |
+
+<p align="right"><a href="#top">↑ Back to top</a></p>
 
 ## Expedition 33
 
@@ -97,6 +112,8 @@ git clone --depth 1 https://github.com/pyL1nx/Games-Screenshots-.git
 | <a href="Images/Expedition%2033/download%20%286%29.jpeg"><img src="Images/Expedition%2033/download%20%286%29.jpeg" width="280" alt="download (6).jpeg"/></a> | <a href="Images/Expedition%2033/download%20%287%29.jpeg"><img src="Images/Expedition%2033/download%20%287%29.jpeg" width="280" alt="download (7).jpeg"/></a> | <a href="Images/Expedition%2033/download%20%288%29.jpeg"><img src="Images/Expedition%2033/download%20%288%29.jpeg" width="280" alt="download (8).jpeg"/></a> |
 | <a href="Images/Expedition%2033/download%20%289%29.jpeg"><img src="Images/Expedition%2033/download%20%289%29.jpeg" width="280" alt="download (9).jpeg"/></a> |  |  |
 
+<p align="right"><a href="#top">↑ Back to top</a></p>
+
 ## Ghost of Tsushima
 
 |  |  |  |
@@ -106,11 +123,15 @@ git clone --depth 1 https://github.com/pyL1nx/Games-Screenshots-.git
 | <a href="Images/Ghost%20of%20Tsushima/Screenshot%202026-05-24%20185701.png"><img src="Images/Ghost%20of%20Tsushima/Screenshot%202026-05-24%20185701.png" width="280" alt="Screenshot 2026-05-24 185701.png"/></a> | <a href="Images/Ghost%20of%20Tsushima/Screenshot%202026-05-24%20185911.png"><img src="Images/Ghost%20of%20Tsushima/Screenshot%202026-05-24%20185911.png" width="280" alt="Screenshot 2026-05-24 185911.png"/></a> | <a href="Images/Ghost%20of%20Tsushima/Screenshot%202026-05-24%20200252.png"><img src="Images/Ghost%20of%20Tsushima/Screenshot%202026-05-24%20200252.png" width="280" alt="Screenshot 2026-05-24 200252.png"/></a> |
 | <a href="Images/Ghost%20of%20Tsushima/Screenshot_2025-11-11_174704.png"><img src="Images/Ghost%20of%20Tsushima/Screenshot_2025-11-11_174704.png" width="280" alt="Screenshot_2025-11-11_174704.png"/></a> |  |  |
 
+<p align="right"><a href="#top">↑ Back to top</a></p>
+
 ## Kingdom Come Deliverance: 2
 
 |  |  |  |
 | :---: | :---: | :---: |
 | <a href="Images/Kingdom%20Come%20Deliverance%3A%202/download%20%281%29.jpeg"><img src="Images/Kingdom%20Come%20Deliverance%3A%202/download%20%281%29.jpeg" width="280" alt="download (1).jpeg"/></a> | <a href="Images/Kingdom%20Come%20Deliverance%3A%202/download%20%282%29.jpeg"><img src="Images/Kingdom%20Come%20Deliverance%3A%202/download%20%282%29.jpeg" width="280" alt="download (2).jpeg"/></a> | <a href="Images/Kingdom%20Come%20Deliverance%3A%202/download%20%283%29.jpeg"><img src="Images/Kingdom%20Come%20Deliverance%3A%202/download%20%283%29.jpeg" width="280" alt="download (3).jpeg"/></a> |
+
+<p align="right"><a href="#top">↑ Back to top</a></p>
 
 ## Lies of P
 
@@ -118,6 +139,8 @@ git clone --depth 1 https://github.com/pyL1nx/Games-Screenshots-.git
 | :---: | :---: | :---: |
 | <a href="Images/Lies%20Of%20P/1627720_20.jpg"><img src="Images/Lies%20Of%20P/1627720_20.jpg" width="280" alt="1627720_20.jpg"/></a> | <a href="Images/Lies%20Of%20P/1627720_23.jpg"><img src="Images/Lies%20Of%20P/1627720_23.jpg" width="280" alt="1627720_23.jpg"/></a> | <a href="Images/Lies%20Of%20P/1627720_26.jpg"><img src="Images/Lies%20Of%20P/1627720_26.jpg" width="280" alt="1627720_26.jpg"/></a> |
 | <a href="Images/Lies%20Of%20P/20260926173359_1.jpg"><img src="Images/Lies%20Of%20P/20260926173359_1.jpg" width="280" alt="20260926173359_1.jpg"/></a> | <a href="Images/Lies%20Of%20P/20260926173445_1.jpg"><img src="Images/Lies%20Of%20P/20260926173445_1.jpg" width="280" alt="20260926173445_1.jpg"/></a> |  |
+
+<p align="right"><a href="#top">↑ Back to top</a></p>
 
 ## Mortal Shell 2
 
@@ -127,11 +150,15 @@ git clone --depth 1 https://github.com/pyL1nx/Games-Screenshots-.git
 | <a href="Images/Mortal%20Shell%202/IMG-20261117-WA0010.jpg"><img src="Images/Mortal%20Shell%202/IMG-20261117-WA0010.jpg" width="280" alt="IMG-20261117-WA0010.jpg"/></a> | <a href="Images/Mortal%20Shell%202/IMG_20261112_004315.jpg"><img src="Images/Mortal%20Shell%202/IMG_20261112_004315.jpg" width="280" alt="IMG_20261112_004315.jpg"/></a> | <a href="Images/Mortal%20Shell%202/IMG_20261121_234305.jpg"><img src="Images/Mortal%20Shell%202/IMG_20261121_234305.jpg" width="280" alt="IMG_20261121_234305.jpg"/></a> |
 | <a href="Images/Mortal%20Shell%202/IMG_20261125_014848.jpg"><img src="Images/Mortal%20Shell%202/IMG_20261125_014848.jpg" width="280" alt="IMG_20261125_014848.jpg"/></a> | <a href="Images/Mortal%20Shell%202/IMG_20261125_014943.jpg"><img src="Images/Mortal%20Shell%202/IMG_20261125_014943.jpg" width="280" alt="IMG_20261125_014943.jpg"/></a> |  |
 
+<p align="right"><a href="#top">↑ Back to top</a></p>
+
 ## Nier Automata
 
 |  |  |
 | :---: | :---: |
 | <a href="Images/Nier%20Automata/IMG-20260816-WA0034.jpg"><img src="Images/Nier%20Automata/IMG-20260816-WA0034.jpg" width="420" alt="IMG-20260816-WA0034.jpg"/></a> | <a href="Images/Nier%20Automata/download%20%2810%29.jpeg"><img src="Images/Nier%20Automata/download%20%2810%29.jpeg" width="420" alt="download (10).jpeg"/></a> |
+
+<p align="right"><a href="#top">↑ Back to top</a></p>
 
 ## Phantam Blade Zero
 
@@ -145,6 +172,8 @@ git clone --depth 1 https://github.com/pyL1nx/Games-Screenshots-.git
 | <a href="Images/Phantam%20Blade%20Zero/4115450_62.jpg"><img src="Images/Phantam%20Blade%20Zero/4115450_62.jpg" width="280" alt="4115450_62.jpg"/></a> | <a href="Images/Phantam%20Blade%20Zero/4115450_65.jpg"><img src="Images/Phantam%20Blade%20Zero/4115450_65.jpg" width="280" alt="4115450_65.jpg"/></a> | <a href="Images/Phantam%20Blade%20Zero/4115450_74.jpg"><img src="Images/Phantam%20Blade%20Zero/4115450_74.jpg" width="280" alt="4115450_74.jpg"/></a> |
 | <a href="Images/Phantam%20Blade%20Zero/4115450_75.jpg"><img src="Images/Phantam%20Blade%20Zero/4115450_75.jpg" width="280" alt="4115450_75.jpg"/></a> | <a href="Images/Phantam%20Blade%20Zero/IMG_20261109_192504.jpg"><img src="Images/Phantam%20Blade%20Zero/IMG_20261109_192504.jpg" width="280" alt="IMG_20261109_192504.jpg"/></a> | <a href="Images/Phantam%20Blade%20Zero/IMG_20261109_192532.jpg"><img src="Images/Phantam%20Blade%20Zero/IMG_20261109_192532.jpg" width="280" alt="IMG_20261109_192532.jpg"/></a> |
 
+<p align="right"><a href="#top">↑ Back to top</a></p>
+
 ## Pragmata
 
 |  |  |  |
@@ -155,6 +184,8 @@ git clone --depth 1 https://github.com/pyL1nx/Games-Screenshots-.git
 | <a href="Images/Pragmata/IMG_20261129_191233.jpg"><img src="Images/Pragmata/IMG_20261129_191233.jpg" width="280" alt="IMG_20261129_191233.jpg"/></a> | <a href="Images/Pragmata/IMG_20261129_191324.jpg"><img src="Images/Pragmata/IMG_20261129_191324.jpg" width="280" alt="IMG_20261129_191324.jpg"/></a> | <a href="Images/Pragmata/IMG_20261129_191344.jpg"><img src="Images/Pragmata/IMG_20261129_191344.jpg" width="280" alt="IMG_20261129_191344.jpg"/></a> |
 | <a href="Images/Pragmata/IMG_20261129_191415.jpg"><img src="Images/Pragmata/IMG_20261129_191415.jpg" width="280" alt="IMG_20261129_191415.jpg"/></a> |  |  |
 
+<p align="right"><a href="#top">↑ Back to top</a></p>
+
 ## Uncharted Lost Legacy
 
 |  |  |  |
@@ -162,3 +193,5 @@ git clone --depth 1 https://github.com/pyL1nx/Games-Screenshots-.git
 | <a href="Images/Uncharted%20-%20Lost%20Legacy/IMG-20261025-WA0011.jpg"><img src="Images/Uncharted%20-%20Lost%20Legacy/IMG-20261025-WA0011.jpg" width="280" alt="IMG-20261025-WA0011.jpg"/></a> | <a href="Images/Uncharted%20-%20Lost%20Legacy/IMG-20261025-WA0012.jpg"><img src="Images/Uncharted%20-%20Lost%20Legacy/IMG-20261025-WA0012.jpg" width="280" alt="IMG-20261025-WA0012.jpg"/></a> | <a href="Images/Uncharted%20-%20Lost%20Legacy/IMG-20261025-WA0013.jpg"><img src="Images/Uncharted%20-%20Lost%20Legacy/IMG-20261025-WA0013.jpg" width="280" alt="IMG-20261025-WA0013.jpg"/></a> |
 | <a href="Images/Uncharted%20-%20Lost%20Legacy/IMG-20261025-WA0014.jpg"><img src="Images/Uncharted%20-%20Lost%20Legacy/IMG-20261025-WA0014.jpg" width="280" alt="IMG-20261025-WA0014.jpg"/></a> | <a href="Images/Uncharted%20-%20Lost%20Legacy/IMG-20261025-WA0015.jpg"><img src="Images/Uncharted%20-%20Lost%20Legacy/IMG-20261025-WA0015.jpg" width="280" alt="IMG-20261025-WA0015.jpg"/></a> | <a href="Images/Uncharted%20-%20Lost%20Legacy/IMG-20261025-WA0016.jpg"><img src="Images/Uncharted%20-%20Lost%20Legacy/IMG-20261025-WA0016.jpg" width="280" alt="IMG-20261025-WA0016.jpg"/></a> |
 | <a href="Images/Uncharted%20-%20Lost%20Legacy/IMG-20261025-WA0017.jpg"><img src="Images/Uncharted%20-%20Lost%20Legacy/IMG-20261025-WA0017.jpg" width="280" alt="IMG-20261025-WA0017.jpg"/></a> |  |  |
+
+<p align="right"><a href="#top">↑ Back to top</a></p>
