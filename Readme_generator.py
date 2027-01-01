@@ -1,4 +1,3 @@
-
 import re
 import urllib.parse
 from pathlib import Path
@@ -80,16 +79,21 @@ lines.extend(["", "---", ""])
 for folder, title, images in gallery_data:
     lines.extend([f"## {title}", ""])
 
-    img_width = 310 if len(images) == 2 else (500 if len(images) == 1 else 195)
+    cols = 2 if len(images) == 2 else (1 if len(images) == 1 else 3)
+    img_width = 268 if cols == 2 else (556 if cols == 1 else 170)
 
     lines.append('<p align="left">')
-    for img in images:
-        encoded = urllib.parse.quote(img.as_posix())
-        lines.append(
-            f'  <kbd><a href="{encoded}">'
-            f'<img src="{encoded}" width="{img_width}" alt="{img.name}"/>'
+    for i in range(0, len(images), cols):
+        row = images[i:i + cols]
+        row_html = " ".join(
+            f'<kbd><a href="{urllib.parse.quote(img.as_posix())}">'
+            f'<img src="{urllib.parse.quote(img.as_posix())}" width="{img_width}" alt="{img.name}"/>'
             f'</a></kbd>'
+            for img in row
         )
+        if i + cols < len(images):
+            row_html += "<br>"
+        lines.append(f"  {row_html}")
     lines.append("</p>")
 
     lines.extend([
