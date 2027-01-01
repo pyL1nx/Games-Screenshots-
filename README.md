@@ -1,1 +1,107 @@
-# Games-Screenshots-
+# Aesthetic Game Wallpapers
+
+Curated, HUD-less virtual photography and desktop wallpapers captured in-game.
+
+## Quick Clone
+```bash
+git clone --depth 1 [https://github.com/pyL1nx/Games-Screenshots-.git](https://github.com/pyL1nx/Games-Screenshots-.git)
+```
+
+## Jump to Game
+- [Banishers   Ghost Of New Eden](#banishers---ghost-of-new-eden)
+- [Bloodborne](#bloodborne)
+- [Crimson Dessert](#crimson-dessert)
+- [Cyberpunk 2077](#cyberpunk-2077)
+- [Expedition 33](#expedition-33)
+- [Ghost Of Tsushima](#ghost-of-tsushima)
+- [Lies Of P](#lies-of-p)
+- [Mortal Shell 2](#mortal-shell-2)
+- [Phantam Blade Zero](#phantam-blade-zero)
+- [Pragmata](#pragmata)
+
+## Banishers   Ghost Of New Eden
+
+|  |  |  |
+| :---: | :---: | :---: |
+| <a href="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261219165553_1.jpg"><img src="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261219165553_1.jpg" width="280" alt="20261219165553_1.jpg"/></a> | <a href="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261219165558_1.jpg"><img src="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261219165558_1.jpg" width="280" alt="20261219165558_1.jpg"/></a> | <a href="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261219165916_1.jpg"><img src="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261219165916_1.jpg" width="280" alt="20261219165916_1.jpg"/></a> |
+| <a href="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261219181254_1.jpg"><img src="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261219181254_1.jpg" width="280" alt="20261219181254_1.jpg"/></a> | <a href="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261219181608_1.jpg"><img src="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261219181608_1.jpg" width="280" alt="20261219181608_1.jpg"/></a> | <a href="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261219181810_1.jpg"><img src="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261219181810_1.jpg" width="280" alt="20261219181810_1.jpg"/></a> |
+| <a href="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261219182002_1.jpg"><img src="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261219182002_1.jpg" width="280" alt="20261219182002_1.jpg"/></a> | <a href="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261219182106_1.jpg"><img src="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261219182106_1.jpg" width="280" alt="20261219182106_1.jpg"/></a> | <a href="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261219182335_1.jpg"><img src="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261219182335_1.jpg" width="280" alt="20261219182335_1.jpg"/></a> |
+| <a href="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261219182926_1.jpg"><img src="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261219182926_1.jpg" width="280" alt="20261219182926_1.jpg"/></a> | <a href="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261220173952_1.jpg"><img src="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261220173952_1.jpg" width="280" alt="20261220173952_1.jpg"/></a> | <a href="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261220180400_1.jpg"><img src="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261220180400_1.jpg" width="280" alt="20261220180400_1.jpg"/></a> |
+| <a href="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261221162302_1.jpg"><img src="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261221162302_1.jpg" width="280" alt="20261221162302_1.jpg"/></a> | <a href="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261221162901_1.jpg"><img src="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261221162901_1.jpg" width="280" alt="20261221162901_1.jpg"/></a> | <a href="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261221173119_1.jpg"><img src="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261221173119_1.jpg" width="280" alt="20261221173119_1.jpg"/></a> |
+| <a href="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261221174630_1.jpg"><img src="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261221174630_1.jpg" width="280" alt="20261221174630_1.jpg"/></a> | <a href="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261222165748_1.jpg"><img src="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261222165748_1.jpg" width="280" alt="20261222165748_1.jpg"/></a> | <a href="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261222170132_1.jpg"><img src="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261222170132_1.jpg" width="280" alt="20261222170132_1.jpg"/></a> |
+| <a href="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261225160903_1.jpg"><img src="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261225160903_1.jpg" width="280" alt="20261225160903_1.jpg"/></a> | <a href="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261225162028_1.jpg"><img src="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261225162028_1.jpg" width="280" alt="20261225162028_1.jpg"/></a> | <a href="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261227214540_1.jpg"><img src="Images/Banishers%20-%20Ghost%20Of%20New%20Eden/20261227214540_1.jpg" width="280" alt="20261227214540_1.jpg"/></a> |
+
+## Bloodborne
+
+|  |  |  |
+| :---: | :---: | :---: |
+| <a href="Images/Bloodborne/Screenshot%202026-10-16%20164038.png"><img src="Images/Bloodborne/Screenshot%202026-10-16%20164038.png" width="280" alt="Screenshot 2026-10-16 164038.png"/></a> | <a href="Images/Bloodborne/Screenshot%202026-10-16%20180505.png"><img src="Images/Bloodborne/Screenshot%202026-10-16%20180505.png" width="280" alt="Screenshot 2026-10-16 180505.png"/></a> | <a href="Images/Bloodborne/Screenshot%202026-10-16%20180926.png"><img src="Images/Bloodborne/Screenshot%202026-10-16%20180926.png" width="280" alt="Screenshot 2026-10-16 180926.png"/></a> |
+| <a href="Images/Bloodborne/Screenshot%202026-10-19%20233906.png"><img src="Images/Bloodborne/Screenshot%202026-10-19%20233906.png" width="280" alt="Screenshot 2026-10-19 233906.png"/></a> | <a href="Images/Bloodborne/Screenshot%202026-10-19%20233916.png"><img src="Images/Bloodborne/Screenshot%202026-10-19%20233916.png" width="280" alt="Screenshot 2026-10-19 233916.png"/></a> | <a href="Images/Bloodborne/Screenshot%202026-10-19%20234004.png"><img src="Images/Bloodborne/Screenshot%202026-10-19%20234004.png" width="280" alt="Screenshot 2026-10-19 234004.png"/></a> |
+| <a href="Images/Bloodborne/Screenshot%202026-10-19%20234009.png"><img src="Images/Bloodborne/Screenshot%202026-10-19%20234009.png" width="280" alt="Screenshot 2026-10-19 234009.png"/></a> | <a href="Images/Bloodborne/Screenshot%202026-10-19%20234038.png"><img src="Images/Bloodborne/Screenshot%202026-10-19%20234038.png" width="280" alt="Screenshot 2026-10-19 234038.png"/></a> |  |
+
+## Crimson Dessert
+
+|  |  |  |
+| :---: | :---: | :---: |
+| <a href="Images/Crimson%20Dessert/screenshot_2026-03-21_173433.png"><img src="Images/Crimson%20Dessert/screenshot_2026-03-21_173433.png" width="280" alt="screenshot_2026-03-21_173433.png"/></a> | <a href="Images/Crimson%20Dessert/screenshot_2026-03-21_173505.png"><img src="Images/Crimson%20Dessert/screenshot_2026-03-21_173505.png" width="280" alt="screenshot_2026-03-21_173505.png"/></a> | <a href="Images/Crimson%20Dessert/screenshot_2026-03-21_173551.png"><img src="Images/Crimson%20Dessert/screenshot_2026-03-21_173551.png" width="280" alt="screenshot_2026-03-21_173551.png"/></a> |
+| <a href="Images/Crimson%20Dessert/screenshot_2026-03-23_145106.png"><img src="Images/Crimson%20Dessert/screenshot_2026-03-23_145106.png" width="280" alt="screenshot_2026-03-23_145106.png"/></a> | <a href="Images/Crimson%20Dessert/screenshot_2026-03-23_145416.png"><img src="Images/Crimson%20Dessert/screenshot_2026-03-23_145416.png" width="280" alt="screenshot_2026-03-23_145416.png"/></a> | <a href="Images/Crimson%20Dessert/screenshot_2026-12-02_103612.png"><img src="Images/Crimson%20Dessert/screenshot_2026-12-02_103612.png" width="280" alt="screenshot_2026-12-02_103612.png"/></a> |
+| <a href="Images/Crimson%20Dessert/screenshot_2026-12-02_103659.png"><img src="Images/Crimson%20Dessert/screenshot_2026-12-02_103659.png" width="280" alt="screenshot_2026-12-02_103659.png"/></a> | <a href="Images/Crimson%20Dessert/screenshot_2026-12-09_215649.png"><img src="Images/Crimson%20Dessert/screenshot_2026-12-09_215649.png" width="280" alt="screenshot_2026-12-09_215649.png"/></a> |  |
+
+## Cyberpunk 2077
+
+|  |  |  |
+| :---: | :---: | :---: |
+| <a href="Images/Cyberpunk%202077/IMG-20260720-WA0033.jpg"><img src="Images/Cyberpunk%202077/IMG-20260720-WA0033.jpg" width="280" alt="IMG-20260720-WA0033.jpg"/></a> | <a href="Images/Cyberpunk%202077/Screenshot%202026-07-21%20224436.png"><img src="Images/Cyberpunk%202077/Screenshot%202026-07-21%20224436.png" width="280" alt="Screenshot 2026-07-21 224436.png"/></a> | <a href="Images/Cyberpunk%202077/Screenshot%202026-07-21%20224717.png"><img src="Images/Cyberpunk%202077/Screenshot%202026-07-21%20224717.png" width="280" alt="Screenshot 2026-07-21 224717.png"/></a> |
+
+## Expedition 33
+
+|  |  |  |
+| :---: | :---: | :---: |
+| <a href="Images/Expedition%2033/IMG-20261231-WA0007.jpg"><img src="Images/Expedition%2033/IMG-20261231-WA0007.jpg" width="280" alt="IMG-20261231-WA0007.jpg"/></a> | <a href="Images/Expedition%2033/IMG-20261231-WA0009.jpg"><img src="Images/Expedition%2033/IMG-20261231-WA0009.jpg" width="280" alt="IMG-20261231-WA0009.jpg"/></a> | <a href="Images/Expedition%2033/IMG-20270101-WA0021%281%29.jpg"><img src="Images/Expedition%2033/IMG-20270101-WA0021%281%29.jpg" width="280" alt="IMG-20270101-WA0021(1).jpg"/></a> |
+| <a href="Images/Expedition%2033/IMG-20270101-WA0022.jpg"><img src="Images/Expedition%2033/IMG-20270101-WA0022.jpg" width="280" alt="IMG-20270101-WA0022.jpg"/></a> | <a href="Images/Expedition%2033/IMG-20270101-WA0024.jpg"><img src="Images/Expedition%2033/IMG-20270101-WA0024.jpg" width="280" alt="IMG-20270101-WA0024.jpg"/></a> | <a href="Images/Expedition%2033/IMG-20270101-WA0026.jpg"><img src="Images/Expedition%2033/IMG-20270101-WA0026.jpg" width="280" alt="IMG-20270101-WA0026.jpg"/></a> |
+
+## Ghost Of Tsushima
+
+|  |  |  |
+| :---: | :---: | :---: |
+| <a href="Images/Ghost%20of%20Tsushima/Screenshot%202025-11-08%20170130.png"><img src="Images/Ghost%20of%20Tsushima/Screenshot%202025-11-08%20170130.png" width="280" alt="Screenshot 2025-11-08 170130.png"/></a> | <a href="Images/Ghost%20of%20Tsushima/Screenshot%202025-11-08%20202019.png"><img src="Images/Ghost%20of%20Tsushima/Screenshot%202025-11-08%20202019.png" width="280" alt="Screenshot 2025-11-08 202019.png"/></a> | <a href="Images/Ghost%20of%20Tsushima/Screenshot%202025-11-08%20203734.png"><img src="Images/Ghost%20of%20Tsushima/Screenshot%202025-11-08%20203734.png" width="280" alt="Screenshot 2025-11-08 203734.png"/></a> |
+| <a href="Images/Ghost%20of%20Tsushima/Screenshot%202026-05-24%20184241.png"><img src="Images/Ghost%20of%20Tsushima/Screenshot%202026-05-24%20184241.png" width="280" alt="Screenshot 2026-05-24 184241.png"/></a> | <a href="Images/Ghost%20of%20Tsushima/Screenshot%202026-05-24%20185204.png"><img src="Images/Ghost%20of%20Tsushima/Screenshot%202026-05-24%20185204.png" width="280" alt="Screenshot 2026-05-24 185204.png"/></a> | <a href="Images/Ghost%20of%20Tsushima/Screenshot%202026-05-24%20185223.png"><img src="Images/Ghost%20of%20Tsushima/Screenshot%202026-05-24%20185223.png" width="280" alt="Screenshot 2026-05-24 185223.png"/></a> |
+| <a href="Images/Ghost%20of%20Tsushima/Screenshot%202026-05-24%20185701.png"><img src="Images/Ghost%20of%20Tsushima/Screenshot%202026-05-24%20185701.png" width="280" alt="Screenshot 2026-05-24 185701.png"/></a> | <a href="Images/Ghost%20of%20Tsushima/Screenshot%202026-05-24%20185911.png"><img src="Images/Ghost%20of%20Tsushima/Screenshot%202026-05-24%20185911.png" width="280" alt="Screenshot 2026-05-24 185911.png"/></a> | <a href="Images/Ghost%20of%20Tsushima/Screenshot%202026-05-24%20200252.png"><img src="Images/Ghost%20of%20Tsushima/Screenshot%202026-05-24%20200252.png" width="280" alt="Screenshot 2026-05-24 200252.png"/></a> |
+| <a href="Images/Ghost%20of%20Tsushima/Screenshot_2025-11-11_174704.png"><img src="Images/Ghost%20of%20Tsushima/Screenshot_2025-11-11_174704.png" width="280" alt="Screenshot_2025-11-11_174704.png"/></a> |  |  |
+
+## Lies Of P
+
+|  |  |  |
+| :---: | :---: | :---: |
+| <a href="Images/Lies%20Of%20P/1627720_20.jpg"><img src="Images/Lies%20Of%20P/1627720_20.jpg" width="280" alt="1627720_20.jpg"/></a> | <a href="Images/Lies%20Of%20P/1627720_23.jpg"><img src="Images/Lies%20Of%20P/1627720_23.jpg" width="280" alt="1627720_23.jpg"/></a> | <a href="Images/Lies%20Of%20P/1627720_26.jpg"><img src="Images/Lies%20Of%20P/1627720_26.jpg" width="280" alt="1627720_26.jpg"/></a> |
+| <a href="Images/Lies%20Of%20P/20260926173359_1.jpg"><img src="Images/Lies%20Of%20P/20260926173359_1.jpg" width="280" alt="20260926173359_1.jpg"/></a> | <a href="Images/Lies%20Of%20P/20260926173445_1.jpg"><img src="Images/Lies%20Of%20P/20260926173445_1.jpg" width="280" alt="20260926173445_1.jpg"/></a> | <a href="Images/Lies%20Of%20P/20260926173607_1.jpg"><img src="Images/Lies%20Of%20P/20260926173607_1.jpg" width="280" alt="20260926173607_1.jpg"/></a> |
+
+## Mortal Shell 2
+
+|  |  |  |
+| :---: | :---: | :---: |
+| <a href="Images/Mortal%20Shell%202/IMG-20261112-WA0004.jpg"><img src="Images/Mortal%20Shell%202/IMG-20261112-WA0004.jpg" width="280" alt="IMG-20261112-WA0004.jpg"/></a> | <a href="Images/Mortal%20Shell%202/IMG-20261116-WA0004.jpg"><img src="Images/Mortal%20Shell%202/IMG-20261116-WA0004.jpg" width="280" alt="IMG-20261116-WA0004.jpg"/></a> | <a href="Images/Mortal%20Shell%202/IMG-20261117-WA0008.jpg"><img src="Images/Mortal%20Shell%202/IMG-20261117-WA0008.jpg" width="280" alt="IMG-20261117-WA0008.jpg"/></a> |
+| <a href="Images/Mortal%20Shell%202/IMG-20261117-WA0010.jpg"><img src="Images/Mortal%20Shell%202/IMG-20261117-WA0010.jpg" width="280" alt="IMG-20261117-WA0010.jpg"/></a> | <a href="Images/Mortal%20Shell%202/IMG_20261112_004315.jpg"><img src="Images/Mortal%20Shell%202/IMG_20261112_004315.jpg" width="280" alt="IMG_20261112_004315.jpg"/></a> | <a href="Images/Mortal%20Shell%202/IMG_20261121_234305.jpg"><img src="Images/Mortal%20Shell%202/IMG_20261121_234305.jpg" width="280" alt="IMG_20261121_234305.jpg"/></a> |
+| <a href="Images/Mortal%20Shell%202/IMG_20261125_014848.jpg"><img src="Images/Mortal%20Shell%202/IMG_20261125_014848.jpg" width="280" alt="IMG_20261125_014848.jpg"/></a> | <a href="Images/Mortal%20Shell%202/IMG_20261125_014943.jpg"><img src="Images/Mortal%20Shell%202/IMG_20261125_014943.jpg" width="280" alt="IMG_20261125_014943.jpg"/></a> |  |
+
+## Phantam Blade Zero
+
+|  |  |  |
+| :---: | :---: | :---: |
+| <a href="Images/Phantam%20Blade%20Zero/4115450_15.jpg"><img src="Images/Phantam%20Blade%20Zero/4115450_15.jpg" width="280" alt="4115450_15.jpg"/></a> | <a href="Images/Phantam%20Blade%20Zero/4115450_16.jpg"><img src="Images/Phantam%20Blade%20Zero/4115450_16.jpg" width="280" alt="4115450_16.jpg"/></a> | <a href="Images/Phantam%20Blade%20Zero/4115450_17.jpg"><img src="Images/Phantam%20Blade%20Zero/4115450_17.jpg" width="280" alt="4115450_17.jpg"/></a> |
+| <a href="Images/Phantam%20Blade%20Zero/4115450_18.jpg"><img src="Images/Phantam%20Blade%20Zero/4115450_18.jpg" width="280" alt="4115450_18.jpg"/></a> | <a href="Images/Phantam%20Blade%20Zero/4115450_26.jpg"><img src="Images/Phantam%20Blade%20Zero/4115450_26.jpg" width="280" alt="4115450_26.jpg"/></a> | <a href="Images/Phantam%20Blade%20Zero/4115450_28.jpg"><img src="Images/Phantam%20Blade%20Zero/4115450_28.jpg" width="280" alt="4115450_28.jpg"/></a> |
+| <a href="Images/Phantam%20Blade%20Zero/4115450_29.jpg"><img src="Images/Phantam%20Blade%20Zero/4115450_29.jpg" width="280" alt="4115450_29.jpg"/></a> | <a href="Images/Phantam%20Blade%20Zero/4115450_3.jpg"><img src="Images/Phantam%20Blade%20Zero/4115450_3.jpg" width="280" alt="4115450_3.jpg"/></a> | <a href="Images/Phantam%20Blade%20Zero/4115450_33.jpg"><img src="Images/Phantam%20Blade%20Zero/4115450_33.jpg" width="280" alt="4115450_33.jpg"/></a> |
+| <a href="Images/Phantam%20Blade%20Zero/4115450_35.jpg"><img src="Images/Phantam%20Blade%20Zero/4115450_35.jpg" width="280" alt="4115450_35.jpg"/></a> | <a href="Images/Phantam%20Blade%20Zero/4115450_36.jpg"><img src="Images/Phantam%20Blade%20Zero/4115450_36.jpg" width="280" alt="4115450_36.jpg"/></a> | <a href="Images/Phantam%20Blade%20Zero/4115450_37.jpg"><img src="Images/Phantam%20Blade%20Zero/4115450_37.jpg" width="280" alt="4115450_37.jpg"/></a> |
+| <a href="Images/Phantam%20Blade%20Zero/4115450_48.jpg"><img src="Images/Phantam%20Blade%20Zero/4115450_48.jpg" width="280" alt="4115450_48.jpg"/></a> | <a href="Images/Phantam%20Blade%20Zero/4115450_51.jpg"><img src="Images/Phantam%20Blade%20Zero/4115450_51.jpg" width="280" alt="4115450_51.jpg"/></a> | <a href="Images/Phantam%20Blade%20Zero/4115450_53.jpg"><img src="Images/Phantam%20Blade%20Zero/4115450_53.jpg" width="280" alt="4115450_53.jpg"/></a> |
+| <a href="Images/Phantam%20Blade%20Zero/4115450_62.jpg"><img src="Images/Phantam%20Blade%20Zero/4115450_62.jpg" width="280" alt="4115450_62.jpg"/></a> | <a href="Images/Phantam%20Blade%20Zero/4115450_65.jpg"><img src="Images/Phantam%20Blade%20Zero/4115450_65.jpg" width="280" alt="4115450_65.jpg"/></a> | <a href="Images/Phantam%20Blade%20Zero/4115450_74.jpg"><img src="Images/Phantam%20Blade%20Zero/4115450_74.jpg" width="280" alt="4115450_74.jpg"/></a> |
+| <a href="Images/Phantam%20Blade%20Zero/4115450_75.jpg"><img src="Images/Phantam%20Blade%20Zero/4115450_75.jpg" width="280" alt="4115450_75.jpg"/></a> | <a href="Images/Phantam%20Blade%20Zero/IMG_20261109_192504.jpg"><img src="Images/Phantam%20Blade%20Zero/IMG_20261109_192504.jpg" width="280" alt="IMG_20261109_192504.jpg"/></a> | <a href="Images/Phantam%20Blade%20Zero/IMG_20261109_192532.jpg"><img src="Images/Phantam%20Blade%20Zero/IMG_20261109_192532.jpg" width="280" alt="IMG_20261109_192532.jpg"/></a> |
+
+## Pragmata
+
+|  |  |  |
+| :---: | :---: | :---: |
+| <a href="Images/Pragmata/3357650_126.jpg"><img src="Images/Pragmata/3357650_126.jpg" width="280" alt="3357650_126.jpg"/></a> | <a href="Images/Pragmata/3357650_128.jpg"><img src="Images/Pragmata/3357650_128.jpg" width="280" alt="3357650_128.jpg"/></a> | <a href="Images/Pragmata/3357650_130.jpg"><img src="Images/Pragmata/3357650_130.jpg" width="280" alt="3357650_130.jpg"/></a> |
+| <a href="Images/Pragmata/3357650_131.jpg"><img src="Images/Pragmata/3357650_131.jpg" width="280" alt="3357650_131.jpg"/></a> | <a href="Images/Pragmata/3357650_132.jpg"><img src="Images/Pragmata/3357650_132.jpg" width="280" alt="3357650_132.jpg"/></a> | <a href="Images/Pragmata/3357650_133.jpg"><img src="Images/Pragmata/3357650_133.jpg" width="280" alt="3357650_133.jpg"/></a> |
+| <a href="Images/Pragmata/3357650_27.jpg"><img src="Images/Pragmata/3357650_27.jpg" width="280" alt="3357650_27.jpg"/></a> | <a href="Images/Pragmata/3357650_73.jpg"><img src="Images/Pragmata/3357650_73.jpg" width="280" alt="3357650_73.jpg"/></a> | <a href="Images/Pragmata/3357650_97.jpg"><img src="Images/Pragmata/3357650_97.jpg" width="280" alt="3357650_97.jpg"/></a> |
+| <a href="Images/Pragmata/IMG_20261129_191233.jpg"><img src="Images/Pragmata/IMG_20261129_191233.jpg" width="280" alt="IMG_20261129_191233.jpg"/></a> | <a href="Images/Pragmata/IMG_20261129_191324.jpg"><img src="Images/Pragmata/IMG_20261129_191324.jpg" width="280" alt="IMG_20261129_191324.jpg"/></a> | <a href="Images/Pragmata/IMG_20261129_191344.jpg"><img src="Images/Pragmata/IMG_20261129_191344.jpg" width="280" alt="IMG_20261129_191344.jpg"/></a> |
+| <a href="Images/Pragmata/IMG_20261129_191415.jpg"><img src="Images/Pragmata/IMG_20261129_191415.jpg" width="280" alt="IMG_20261129_191415.jpg"/></a> |  |  |
