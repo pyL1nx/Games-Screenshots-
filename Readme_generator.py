@@ -44,9 +44,9 @@ lines = [
     "# Aesthetic Game Screenshots",
     "Curated, HUD-less virtual photography , captured in-game.",
     "",
-    f'![Images](https://img.shields.io/badge/Wallpapers-{total_images}-8b5cf6?style=for-the-badge) '
+    f'![Images](https://img.shields.io/badge/Images-{total_images}-8b5cf6?style=for-the-badge) '
     f'![Games](https://img.shields.io/badge/Games-{len(gallery_data)}-0ea5e9?style=for-the-badge) '
-    '![Resolution](https://img.shields.io/badge/Resolution-1080p-10b981?style=for-the-badge)',
+    '![Resolution](https://img.shields.io/badge/Resolution-1080p+-10b981?style=for-the-badge)',
     "",
     "</div>",
     "",
