@@ -13,6 +13,7 @@ git clone --depth 1 [https://github.com/pyL1nx/Games-Screenshots-.git](https://g
 - [Bloodborne](#bloodborne)
 - [Crimson Desert](#crimson-desert)
 - [Cyberpunk 2077](#cyberpunk-2077)
+- [Elden Ring](#elden-ring)
 - [Expedition 33](#expedition-33)
 - [Ghost Of Tsushima](#ghost-of-tsushima)
 - [Kingdom Come Deliverance: 2](#kingdom-come-deliverance-2)
@@ -63,6 +64,12 @@ git clone --depth 1 [https://github.com/pyL1nx/Games-Screenshots-.git](https://g
 |  |  |  |
 | :---: | :---: | :---: |
 | <a href="Images/Cyberpunk%202077/IMG-20260720-WA0033.jpg"><img src="Images/Cyberpunk%202077/IMG-20260720-WA0033.jpg" width="280" alt="IMG-20260720-WA0033.jpg"/></a> | <a href="Images/Cyberpunk%202077/Screenshot%202026-07-21%20224717.png"><img src="Images/Cyberpunk%202077/Screenshot%202026-07-21%20224717.png" width="280" alt="Screenshot 2026-07-21 224717.png"/></a> |  |
+
+## Elden Ring
+
+|  |  |  |
+| :---: | :---: | :---: |
+| <a href="Images/Elden%20Ring/maxresdefault.jpg"><img src="Images/Elden%20Ring/maxresdefault.jpg" width="280" alt="maxresdefault.jpg"/></a> |  |  |
 
 ## Expedition 33
 
