@@ -1,7 +1,7 @@
 <a id="top"></a>
 <div align="center">
 
-# Aesthetic Game Screenshots
+# Games Gallery | 刻
 Curated, HUD-less virtual photography, captured in-game.
 
 ![Images](https://img.shields.io/badge/Images-136-161b22?style=flat-square&labelColor=0d1117) ![Games](https://img.shields.io/badge/Games-16-161b22?style=flat-square&labelColor=0d1117) ![Resolution](https://img.shields.io/badge/Resolution-1080p+-161b22?style=flat-square&labelColor=0d1117)
