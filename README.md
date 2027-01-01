@@ -14,22 +14,22 @@ git clone --depth 1 https://github.com/pyL1nx/Games-Screenshots-.git
 
 ## Jump to Game
 
-- [Assassin's Creed: Unity](#assassins-creed-unity) (6)
-- [Banishers Ghost of New Eden](#banishers-ghost-of-new-eden) (21)
-- [Black Myth Wukong](#black-myth-wukong) (2)
-- [Bloodborne](#bloodborne) (8)
-- [Crimson Desert](#crimson-desert) (9)
-- [Cyberpunk 2077](#cyberpunk-2077) (2)
-- [Elden Ring](#elden-ring) (3)
-- [Expedition 33](#expedition-33) (16)
-- [Ghost of Tsushima](#ghost-of-tsushima) (10)
-- [Kingdom Come Deliverance: 2](#kingdom-come-deliverance-2) (3)
-- [Lies of P](#lies-of-p) (5)
-- [Mortal Shell 2](#mortal-shell-2) (8)
-- [Nier Automata](#nier-automata) (2)
-- [Phantam Blade Zero](#phantam-blade-zero) (21)
-- [Pragmata](#pragmata) (13)
-- [Uncharted Lost Legacy](#uncharted-lost-legacy) (7)
+- [Assassin's Creed: Unity](#assassins-creed-unity)
+- [Banishers Ghost of New Eden](#banishers-ghost-of-new-eden)
+- [Black Myth Wukong](#black-myth-wukong)
+- [Bloodborne](#bloodborne)
+- [Crimson Desert](#crimson-desert)
+- [Cyberpunk 2077](#cyberpunk-2077)
+- [Elden Ring](#elden-ring)
+- [Expedition 33](#expedition-33)
+- [Ghost of Tsushima](#ghost-of-tsushima)
+- [Kingdom Come Deliverance: 2](#kingdom-come-deliverance-2)
+- [Lies of P](#lies-of-p)
+- [Mortal Shell 2](#mortal-shell-2)
+- [Nier Automata](#nier-automata)
+- [Phantam Blade Zero](#phantam-blade-zero)
+- [Pragmata](#pragmata)
+- [Uncharted Lost Legacy](#uncharted-lost-legacy)
 
 ---
 
