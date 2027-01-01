@@ -68,11 +68,6 @@ lines.extend([
     "",
     "</div>",
     "",
-    "## Quick Clone",
-    "```bash",
-    f"git clone --depth 1 {REPO_URL}",
-    "```",
-    "",
     "## Jump to Game",
     "",
 ])
