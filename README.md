@@ -51,7 +51,7 @@ git clone --depth 1 [https://github.com/pyL1nx/Games-Screenshots-.git](https://g
 
 |  |  |  |
 | :---: | :---: | :---: |
-| <a href="Images/Cyberpunk%202077/IMG-20260720-WA0033.jpg"><img src="Images/Cyberpunk%202077/IMG-20260720-WA0033.jpg" width="280" alt="IMG-20260720-WA0033.jpg"/></a> | <a href="Images/Cyberpunk%202077/Screenshot%202026-07-21%20224436.png"><img src="Images/Cyberpunk%202077/Screenshot%202026-07-21%20224436.png" width="280" alt="Screenshot 2026-07-21 224436.png"/></a> | <a href="Images/Cyberpunk%202077/Screenshot%202026-07-21%20224717.png"><img src="Images/Cyberpunk%202077/Screenshot%202026-07-21%20224717.png" width="280" alt="Screenshot 2026-07-21 224717.png"/></a> |
+| <a href="Images/Cyberpunk%202077/IMG-20260720-WA0033.jpg"><img src="Images/Cyberpunk%202077/IMG-20260720-WA0033.jpg" width="280" alt="IMG-20260720-WA0033.jpg"/></a> | <a href="Images/Cyberpunk%202077/Screenshot%202026-07-21%20224717.png"><img src="Images/Cyberpunk%202077/Screenshot%202026-07-21%20224717.png" width="280" alt="Screenshot 2026-07-21 224717.png"/></a> |  |
 
 ## Expedition 33
 
