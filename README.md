@@ -6,7 +6,7 @@
 # Games Gallery | 刻
 Curated, HUD-less virtual photography, captured in-game.
 
-![Images](https://img.shields.io/badge/Images-142-161b22?style=flat-square&labelColor=0d1117) ![Games](https://img.shields.io/badge/Games-16-161b22?style=flat-square&labelColor=0d1117) ![Resolution](https://img.shields.io/badge/Resolution-1080p+-161b22?style=flat-square&labelColor=0d1117)
+![Images](https://img.shields.io/badge/Images-154-161b22?style=flat-square&labelColor=0d1117) ![Games](https://img.shields.io/badge/Games-16-161b22?style=flat-square&labelColor=0d1117) ![Resolution](https://img.shields.io/badge/Resolution-1080p+-161b22?style=flat-square&labelColor=0d1117)
 
 </div>
 
@@ -182,6 +182,26 @@ Curated, HUD-less virtual photography, captured in-game.
 ## Expedition 33
 
 <table>
+  <tr>
+    <td width="33%" align="center"><a href="Images/Expedition%2033/20261230175106_1.jpg"><img src="Images/Expedition%2033/20261230175106_1.jpg" width="100%" alt="20261230175106_1.jpg"/></a></td>
+    <td width="33%" align="center"><a href="Images/Expedition%2033/20270102161649_1.jpg"><img src="Images/Expedition%2033/20270102161649_1.jpg" width="100%" alt="20270102161649_1.jpg"/></a></td>
+    <td width="33%" align="center"><a href="Images/Expedition%2033/20270102161957_1.jpg"><img src="Images/Expedition%2033/20270102161957_1.jpg" width="100%" alt="20270102161957_1.jpg"/></a></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><a href="Images/Expedition%2033/20270102162955_1.jpg"><img src="Images/Expedition%2033/20270102162955_1.jpg" width="100%" alt="20270102162955_1.jpg"/></a></td>
+    <td width="33%" align="center"><a href="Images/Expedition%2033/20270102163418_1.jpg"><img src="Images/Expedition%2033/20270102163418_1.jpg" width="100%" alt="20270102163418_1.jpg"/></a></td>
+    <td width="33%" align="center"><a href="Images/Expedition%2033/20270102164123_1.jpg"><img src="Images/Expedition%2033/20270102164123_1.jpg" width="100%" alt="20270102164123_1.jpg"/></a></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><a href="Images/Expedition%2033/20270102164148_1.jpg"><img src="Images/Expedition%2033/20270102164148_1.jpg" width="100%" alt="20270102164148_1.jpg"/></a></td>
+    <td width="33%" align="center"><a href="Images/Expedition%2033/20270102164936_1.jpg"><img src="Images/Expedition%2033/20270102164936_1.jpg" width="100%" alt="20270102164936_1.jpg"/></a></td>
+    <td width="33%" align="center"><a href="Images/Expedition%2033/20270102170618_1.jpg"><img src="Images/Expedition%2033/20270102170618_1.jpg" width="100%" alt="20270102170618_1.jpg"/></a></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><a href="Images/Expedition%2033/20270102172203_1.jpg"><img src="Images/Expedition%2033/20270102172203_1.jpg" width="100%" alt="20270102172203_1.jpg"/></a></td>
+    <td width="33%" align="center"><a href="Images/Expedition%2033/20270102172937_1.jpg"><img src="Images/Expedition%2033/20270102172937_1.jpg" width="100%" alt="20270102172937_1.jpg"/></a></td>
+    <td width="33%" align="center"><a href="Images/Expedition%2033/20270102173113_1.jpg"><img src="Images/Expedition%2033/20270102173113_1.jpg" width="100%" alt="20270102173113_1.jpg"/></a></td>
+  </tr>
   <tr>
     <td width="33%" align="center"><a href="Images/Expedition%2033/IMG-20261231-WA0007.jpg"><img src="Images/Expedition%2033/IMG-20261231-WA0007.jpg" width="100%" alt="IMG-20261231-WA0007.jpg"/></a></td>
     <td width="33%" align="center"><a href="Images/Expedition%2033/IMG-20261231-WA0008.jpg"><img src="Images/Expedition%2033/IMG-20261231-WA0008.jpg" width="100%" alt="IMG-20261231-WA0008.jpg"/></a></td>
