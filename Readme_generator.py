@@ -80,21 +80,24 @@ for folder, title, images in gallery_data:
     lines.extend([f"## {title}", ""])
 
     cols = 2 if len(images) == 2 else (1 if len(images) == 1 else 3)
-    img_width = 268 if cols == 2 else (556 if cols == 1 else 170)
+    col_pct = "50%" if cols == 2 else ("100%" if cols == 1 else "33%")
 
-    lines.append('<p align="left">')
+    lines.append("<table>")
     for i in range(0, len(images), cols):
         row = images[i:i + cols]
-        row_html = " ".join(
-            f'<kbd><a href="{urllib.parse.quote(img.as_posix())}">'
-            f'<img src="{urllib.parse.quote(img.as_posix())}" width="{img_width}" alt="{img.name}"/>'
-            f'</a></kbd>'
-            for img in row
-        )
-        if i + cols < len(images):
-            row_html += "<br>"
-        lines.append(f"  {row_html}")
-    lines.append("</p>")
+        lines.append("  <tr>")
+        for img in row:
+            encoded = urllib.parse.quote(img.as_posix())
+            lines.append(
+                f'    <td width="{col_pct}" align="center">'
+                f'<a href="{encoded}">'
+                f'<img src="{encoded}" width="100%" alt="{img.name}"/>'
+                f'</a></td>'
+            )
+        for _ in range(cols - len(row)):
+            lines.append(f'    <td width="{col_pct}"></td>')
+        lines.append("  </tr>")
+    lines.append("</table>")
 
     lines.extend([
         "",
