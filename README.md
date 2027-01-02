@@ -6,7 +6,7 @@
 # Games Gallery | 刻
 Curated, HUD-less virtual photography, captured in-game.
 
-![Images](https://img.shields.io/badge/Images-140-161b22?style=flat-square&labelColor=0d1117) ![Games](https://img.shields.io/badge/Games-16-161b22?style=flat-square&labelColor=0d1117) ![Resolution](https://img.shields.io/badge/Resolution-1080p+-161b22?style=flat-square&labelColor=0d1117)
+![Images](https://img.shields.io/badge/Images-139-161b22?style=flat-square&labelColor=0d1117) ![Games](https://img.shields.io/badge/Games-16-161b22?style=flat-square&labelColor=0d1117) ![Resolution](https://img.shields.io/badge/Resolution-1080p+-161b22?style=flat-square&labelColor=0d1117)
 
 </div>
 
@@ -166,9 +166,8 @@ Curated, HUD-less virtual photography, captured in-game.
 
 <table>
   <tr>
-    <td width="33%" align="center"><a href="Images/Elden%20Ring/1245620_1.jpg"><img src="Images/Elden%20Ring/1245620_1.jpg" width="100%" alt="1245620_1.jpg"/></a></td>
-    <td width="33%" align="center"><a href="Images/Elden%20Ring/1245620_8.jpg"><img src="Images/Elden%20Ring/1245620_8.jpg" width="100%" alt="1245620_8.jpg"/></a></td>
-    <td width="33%" align="center"><a href="Images/Elden%20Ring/maxresdefault.jpg"><img src="Images/Elden%20Ring/maxresdefault.jpg" width="100%" alt="maxresdefault.jpg"/></a></td>
+    <td width="50%" align="center"><a href="Images/Elden%20Ring/1245620_1.jpg"><img src="Images/Elden%20Ring/1245620_1.jpg" width="100%" alt="1245620_1.jpg"/></a></td>
+    <td width="50%" align="center"><a href="Images/Elden%20Ring/1245620_8.jpg"><img src="Images/Elden%20Ring/1245620_8.jpg" width="100%" alt="1245620_8.jpg"/></a></td>
   </tr>
 </table>
 
