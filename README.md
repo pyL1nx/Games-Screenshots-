@@ -6,7 +6,7 @@
 # Games Gallery | 刻
 Curated, HUD-less virtual photography, captured in-game.
 
-![Images](https://img.shields.io/badge/Images-138-161b22?style=flat-square&labelColor=0d1117) ![Games](https://img.shields.io/badge/Games-16-161b22?style=flat-square&labelColor=0d1117) ![Resolution](https://img.shields.io/badge/Resolution-1080p+-161b22?style=flat-square&labelColor=0d1117)
+![Images](https://img.shields.io/badge/Images-140-161b22?style=flat-square&labelColor=0d1117) ![Games](https://img.shields.io/badge/Games-16-161b22?style=flat-square&labelColor=0d1117) ![Resolution](https://img.shields.io/badge/Resolution-1080p+-161b22?style=flat-square&labelColor=0d1117)
 
 </div>
 
@@ -94,8 +94,14 @@ Curated, HUD-less virtual photography, captured in-game.
 
 <table>
   <tr>
-    <td width="50%" align="center"><a href="Images/Black%20Myth%20Wukong/2358720_2.jpg"><img src="Images/Black%20Myth%20Wukong/2358720_2.jpg" width="100%" alt="2358720_2.jpg"/></a></td>
-    <td width="50%" align="center"><a href="Images/Black%20Myth%20Wukong/2358720_7.jpg"><img src="Images/Black%20Myth%20Wukong/2358720_7.jpg" width="100%" alt="2358720_7.jpg"/></a></td>
+    <td width="33%" align="center"><a href="Images/Black%20Myth%20Wukong/20260907152601_1.jpg"><img src="Images/Black%20Myth%20Wukong/20260907152601_1.jpg" width="100%" alt="20260907152601_1.jpg"/></a></td>
+    <td width="33%" align="center"><a href="Images/Black%20Myth%20Wukong/20260911171235_1.jpg"><img src="Images/Black%20Myth%20Wukong/20260911171235_1.jpg" width="100%" alt="20260911171235_1.jpg"/></a></td>
+    <td width="33%" align="center"><a href="Images/Black%20Myth%20Wukong/2358720_2.jpg"><img src="Images/Black%20Myth%20Wukong/2358720_2.jpg" width="100%" alt="2358720_2.jpg"/></a></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><a href="Images/Black%20Myth%20Wukong/2358720_7.jpg"><img src="Images/Black%20Myth%20Wukong/2358720_7.jpg" width="100%" alt="2358720_7.jpg"/></a></td>
+    <td width="33%"></td>
+    <td width="33%"></td>
   </tr>
 </table>
 
